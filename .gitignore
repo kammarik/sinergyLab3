@@ -1,0 +1,45 @@
+# Папки с результатами сборки (бинарные файлы)
+Debug/
+Release/
+x64/
+Win32/
+
+# Файлы проектов и решений Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.csproj
+
+# Пользовательские настройки редактора Visual Studio
+*.suo
+*.user
+
+# Файлы сборки CMake (если используется)
+cmake-build-debug/
+cmake-build-release/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ======== Специфичные для Visual Studio и Windows ========
+
+# Папки с временными файлами и кэшем
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Файлы журналов и отчетов об ошибках
+*.log
+*.err
+*.sdf
+*.opensdf
+ipch/
+
+# Файлы дампов (crash dump)
+*.dmp
+
+# Файл базы данных IntelliSense (индексация кода)
+VC.db
